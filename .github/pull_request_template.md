@@ -10,7 +10,7 @@ Body: 3–10 bullet lines, no headings. Start with the change itself, not "This 
   - What you checked, with numbers ("384 passed"). What you didn't check.
   - Merge conditions ("Do not merge before #6." / "Merging this changes nothing live.").
   - Related PRs in one line ("Follows #23."). Scope cuts in one line ("Not in this PR: …").
-  - Need something from the reviewer? One ask, last bullet, answerable in a word.
+  - No closing ask: opening the PR is the ask. A question for the reviewer goes in a PR comment.
 
 Don't retell the diff file by file or pad it out. Rationale goes in the commit message or the vault.
 Don't name a customer in a shared product repo or a public repo.
